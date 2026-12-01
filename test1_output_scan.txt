@@ -1,0 +1,55 @@
+Number        1000
+Raise         **
+Number        500
+Equals        =
+Number        78
+Divide        /
+Number        90
+Equals        =
+Number        123
+Multiply      *
+Number        45
+Plus          +
+Number        62
+Equals        =
+Colon         :
+Assign        :=
+LessThan      <
+LTEqual       <=
+GreaterThan   >
+GTEqual       >=
+Not Equal     !=
+String        "Sof Schtinky"
+Identifier    ___sad__25
+Semicolon     ;
+Comma         ,
+LeftParen     (
+RightParen    )
+Number        1.1
+Number        11.1
+Number        11.11
+Lexical Error: Invalid number format (line #17)
+Error         
+Lexical Error: Invalid number format (line #18)
+Error         
+Lexical Error: Illegal character/character sequence (line #18)
+Error         
+Number        10e10
+Number        10E+10
+Number        10E-10
+Lexical Error: Invalid number format (line #23)
+Error         
+Lexical Error: Invalid number format (line #23)
+Error         
+Identifier    dghkj
+Lexical Error: Invalid number format (line #25)
+Error         
+Lexical Error: Invalid number format (line #26)
+Error         
+IF            IF
+PRINT         PRINT
+NOT           NOT
+AND           AND
+Identifier    haf
+Identifier    fasdfgd
+Identifier    sdf
